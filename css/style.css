@@ -1,0 +1,20 @@
+*{
+padding: 0px;
+margin: 0px;
+box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    color:black;
+}
+.header-wrapper{
+    align-items: center;
+    padding: 10px;
+}
+.row{
+    align-items: center;
+}
+ /* .plants-wrapper>div>div:not(:first-child) :not(:nth-child(2)){
+color: green;
+
+}  */
