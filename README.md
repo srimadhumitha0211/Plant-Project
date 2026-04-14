@@ -1,25 +1,19 @@
-# Plant Project
+Plant UI Project
 
-Small static landing page for a plant shop. Single-page site with layout/styles in `index.html` and `css/style.css`.
+A modern and responsive Plant UI built by converting an online Figma design into a functional web interface.
+This project focuses on improving my design-to-code skills, layout structuring, and frontend development practices .
 
-Quick preview (PowerShell):
+About the Project
 
-```powershell
-# from project root
-python -m http.server 8000
-# then open http://localhost:8000 in your browser
-```
+This project is a frontend practice project where I implemented a plant-themed user interface from an online Figma design.
 
-Files of interest
-- `index.html` — single-page HTML entrypoint (uses Bootstrap CDN)
-- `css/style.css` — site stylesheet
-- `css/img/body/` — image assets (note: some filenames contain spaces and parentheses)
-- `.github/copilot-instructions.md` — AI agent guidance added to the repo
+The goal was to:
 
-Notes for contributors
-- No build step or package manager present. Edit `index.html` or `css/style.css` and refresh the browser to see changes.
-- When adding or renaming images, prefer simple filenames (dashes or underscores) to avoid URL encoding issues.
+Translate UI design into clean code
+Build a responsive layout
+Improve real-world frontend development skills
 
-If you'd like, I can also:
-- standardize image filenames and update references, or
-- add a tiny `js/` scaffold for interactive behavior.
+Tech Stack
+HTML5
+CSS3
+Responsive Design (Flexbox)
